@@ -1,0 +1,75 @@
+{
+  "split": "test",
+  "epochs": 100,
+  "kelas": [
+    "bacterial_spot",
+    "early_blight",
+    "healthy",
+    "late_blight",
+    "leaf_mold",
+    "mosaic_virus",
+    "septoria_spot",
+    "spotted_spider_mites",
+    "target_spot",
+    "yellow_leaf_curl"
+  ],
+  "jumlah_gambar": {
+    "train": 701,
+    "valid": 200,
+    "test": 100
+  },
+  "model": [
+    {
+      "nama": "YOLO11s",
+      "file": "best_yolo11s.pt",
+      "precision": 0.9451130595390653,
+      "recall": 0.97128929162721,
+      "f1": 0.9580224043752242,
+      "map50": 0.979027902790279,
+      "map": 0.8427816424499593,
+      "ms": 12.16881487001956,
+      "per_kelas": [
+        {
+          "kelas": "bacterial_spot",
+          "ap50": 0.9189918991899186
+        },
+        {
+          "kelas": "early_blight",
+          "ap50": 1.0
+        },
+        {
+          "kelas": "healthy",
+          "ap50": 1.0
+        },
+        {
+          "kelas": "late_blight",
+          "ap50": 1.0
+        },
+        {
+          "kelas": "leaf_mold",
+          "ap50": 1.0
+        },
+        {
+          "kelas": "mosaic_virus",
+          "ap50": 1.0
+        },
+        {
+          "kelas": "septoria_spot",
+          "ap50": 0.8712871287128713
+        },
+        {
+          "kelas": "spotted_spider_mites",
+          "ap50": 1.0
+        },
+        {
+          "kelas": "target_spot",
+          "ap50": 1.0
+        },
+        {
+          "kelas": "yellow_leaf_curl",
+          "ap50": 1.0
+        }
+      ]
+    }
+  ]
+}
